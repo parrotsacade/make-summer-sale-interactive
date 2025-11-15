@@ -1,262 +1,253 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Summer Sale</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-</head>
-<body class="lg:px- xl:px-0">
-  <!-- header -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="lg:px- xl:px-0">
+    <!-- header -->
 
-
-    <header class="bg-[#F9F6E2] ">
-      <section class="lg:max-w-5xl lg:px-6 xl:px-0 lg:justify-evenly md:pb-130 lg:pb-0  md:justify-around xl:justify-between mx-auto flex flex-col-reverse pb-6 sm:pb-0 pt-10 lg:flex-row  items-center justify-between h-[500px]">
-
-        <div class="text-center pb-2 lg:pb-0  space-y-4 font-semibold">
+    <header class="bg-[#F9F6E2]">
+      <section
+        class="lg:max-w-5xl lg:px-6 xl:px-0 lg:justify-evenly md:pb-130 lg:pb-0 md:justify-around xl:justify-between mx-auto flex flex-col-reverse pb-6 sm:pb-0 pt-10 lg:flex-row items-center justify-between h-[500px]"
+      >
+        <div class="text-center pb-2 lg:pb-0 space-y-4 font-semibold">
           <p class="text-lg sm:text-xl">---SALE FEVER---</p>
-          <h1 class="sm:text-4xl text-3xl font-semibold pt-2">Purchase TK 200 or <br> above & get <span>20% off</span></h1>
+          <h1 class="sm:text-4xl text-3xl font-semibold pt-2">
+            Purchase TK 200 or <br />
+            above & get <span>20% off</span>
+          </h1>
           <div class="flex gap-2 justify-center pt-4 items-center">
             <p>Use Promo Code</p>
-            <button class="bg-[#E527B2] text-white cursor-pointer  px-3 py-1 rounded-sm">SELL200</button>
+            <button
+              class="bg-[#E527B2] text-white cursor-pointer px-3 py-1 rounded-sm"
+            >
+              SELL200
+            </button>
           </div>
-
         </div>
         <div class="lg:w-[400px] w-[300px]">
-          <img src="./images/headerimg.png" alt="">
+          <img src="./images/headerimg.png" alt="" />
         </div>
       </section>
     </header>
 
     <!-- Card-container -->
-    
-    <section class="lg:max-w-5xl lg:px-6 xl:px-0 xl:max-w-6xl md:max-w-5xl  lg:mx-auto  md:justify-around  mx-auto   flex flex-col  lg:flex-row  mt-20 ">
 
-     
-      <div class="lg:w-[70%] flex flex-col  mx-10 lg:mx-0 gap-10  justify-between  ">
-
-        <section class="flex flex-col gap-8 ">
-
-          
-
-       <div class="text-center sm:text-start" id="Kitchenware">
+    <section
+      class="lg:max-w-5xl lg:px-6 xl:px-0 xl:max-w-6xl md:max-w-5xl lg:mx-auto md:justify-around mx-auto flex flex-col lg:flex-row mt-20"
+    >
+      <div
+        class="lg:w-[70%] flex flex-col mx-10 lg:mx-0 gap-10 justify-between"
+      >
+        <section class="flex flex-col gap-8">
+          <div class="text-center sm:text-start" id="Kitchenware">
             <h1 class="text-3xl lg:text-2xl font-semibold">Kitchenware</h1>
           </div>
-          
-          <div id="parents" class="flex flex-col items-center space-y-4 sm:flex-row sm:justify-around">
 
-          <div>  
+          <div
+            id="parents"
+            class="flex flex-col items-center space-y-4 sm:flex-row sm:justify-around"
+          >
+            <!--First card  -->
+            <div onclick="getProductData(this)" data-name="K. Accessories" data-price="39.00">
+              <div class="text-center w-[140px] flex flex-col items-center">
+                <img src="./images/img-1.png" alt="" />
+                <i class="flex gap-1">
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                </i>
+                <h1 id="first-card-name" class="text-lg font-semibold">
+                  K. Accessories
+                </h1>
+                <p id="first-card-price" class="text-gray-600">39.00 TK</p>
+              </div>
+            </div>
 
-          <div class="text-center w-[140px] flex flex-col items-center ">
-            <img src="./images/img-1.png" alt="">
-            <i class="flex gap-1">
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-            </i>
-            <h1 class="text-lg font-semibold">K. Accessories</h1>
-            <p class="text-gray-600">39.00 TK</p>
+            <!-- Second Card -->
+            <div onclick="getProductData(this)" data-name="K. Accessories" data-price="26.00">
+              <div class="text-center w-[140px] flex flex-col items-center">
+                <img src="./images/img-2.png" alt="" />
+                <i class="flex gap-1">
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                </i>
+                <h1 id="second-card-name" class="text-lg font-semibold">
+                  K. Accessories
+                </h1>
+                <p id="second-card-price" class="text-gray-600">26.00 TK</p>
+              </div>
+            </div>
+
+            <!-- Third Card  -->
+            <div onclick="getProductData(this)" data-name="Home Cooker" data-price="49.00">
+              <div class="text-center w-[140px] flex flex-col items-center">
+                <img src="./images/img-3.png" alt="" />
+                <i class="flex gap-1">
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                </i>
+                <h1 id="third-card-name" class="text-lg font-semibold">
+                  Home Cooker
+                </h1>
+                <p id="third-card-price" class="text-gray-600">49.00 TK</p>
+              </div>
+            </div>
           </div>
-
-          </div>
-
-          <div>  
-
-          <div class="text-center w-[140px] flex flex-col items-center ">
-            <img src="./images/img-2.png" alt="">
-            <i class="flex gap-1">
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-            </i>
-            <h1 class="text-lg font-semibold">K. Accessories</h1>
-            <p class="text-gray-600">26.00 TK</p>
-          </div>
-
-          </div>
-
-          <div>  
-
-          <div class="text-center w-[140px] flex flex-col items-center ">
-            <img src="./images/img-3.png" alt="">
-            <i class="flex gap-1">
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-            </i>
-            <h1 class="text-lg font-semibold">Home Cooker</h1>
-            <p class="text-gray-600">49.00 TK</p>
-          </div>
-
-          </div>
-
-
-</div>
-
-
         </section>
 
-        <section class="flex flex-col gap-8 ">
-
-          
-
-       <div class="text-center sm:text-start" id="Kitchenware">
+        <section class="flex flex-col gap-8">
+          <div class="text-center sm:text-start" id="Kitchenware">
             <h1 class="text-3xl lg:text-2xl font-semibold">Sportswear</h1>
           </div>
-          
-          <div id="parents" class="flex flex-col items-center space-y-4 sm:flex-row sm:justify-around">
 
-          <div>  
+          <div
+            id="parents"
+            class="flex flex-col items-center space-y-4 sm:flex-row sm:justify-around"
+          >
+            <!--Fourth card  -->
+            <div onclick="getProductData(this)" data-name="Cap" data-price="49.00">
+              <div class="text-center w-[140px] flex flex-col items-center">
+                <img src="./images/img-4.png" alt="" />
+                <i class="flex gap-1">
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                </i>
+                <h1 class="text-lg font-semibold">Cap</h1>
+                <p class="text-gray-600">49.00 TK</p>
+              </div>
+            </div>
 
-          <div class="text-center w-[140px] flex flex-col items-center ">
-            <img src="./images/img-4.png" alt="">
-            <i class="flex gap-1">
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-            </i>
-            <h1 class="text-lg font-semibold">K. Accessories</h1>
-            <p class="text-gray-600">49.00 TK</p>
+            <!--Fifth card  -->
+            <div onclick="getProductData(this)" data-name="T-shirt" data-price="69.00">
+              <div class="text-center w-[140px] flex flex-col items-center">
+                <img src="./images/img-5.png" alt="" />
+                <i class="flex gap-1">
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                </i>
+                <h1 class="text-lg font-semibold">T-shirt</h1>
+                <p class="text-gray-600">69.00 TK</p>
+              </div>
+            </div>
+
+            <!--Sixth card  -->
+            <div onclick="getProductData(this)" data-name="Shoe" data-price="159.00">
+              <div class="text-center w-[140px] flex flex-col items-center">
+                <img src="./images/img-6.png" alt="" />
+                <i class="flex gap-1">
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                </i>
+                <h1 class="text-lg font-semibold">Shoe</h1>
+                <p class="text-gray-600">159.00 TK</p>
+              </div>
+            </div>
           </div>
-
-          </div>
-
-          <div>  
-
-          <div class="text-center w-[140px] flex flex-col items-center ">
-            <img src="./images/img-5.png" alt="">
-            <i class="flex gap-1">
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-            </i>
-            <h1 class="text-lg font-semibold">K. Accessories</h1>
-            <p class="text-gray-600">69.00 TK</p>
-          </div>
-
-          </div>
-
-          <div>  
-
-          <div class="text-center w-[140px] flex flex-col items-center ">
-            <img src="./images/img-6.png" alt="">
-            <i class="flex gap-1">
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-            </i>
-            <h1 class="text-lg font-semibold">Home Cooker</h1>
-            <p class="text-gray-600">159.00 TK</p>
-          </div>
-
-          </div>
-
-
-</div>
-
-
         </section>
 
-
-        <section class="flex flex-col gap-8 ">
-
-          
-
-       <div class="text-center sm:text-start" id="Kitchenware">
+        <section class="flex flex-col gap-8">
+          <div class="text-center sm:text-start" id="Kitchenware">
             <h1 class="text-3xl lg:text-2xl font-semibold">Furniture</h1>
           </div>
-          
-          <div id="parents" class="flex flex-col items-center space-y-4 sm:flex-row sm:justify-around">
 
-          <div>  
+          <div
+            id="parents"
+            class="flex flex-col items-center space-y-4 sm:flex-row sm:justify-around"
+          >
+            <!-- 7th card -->
+            <div onclick="getProductData(this)" data-name="Sofa" data-price="185.00">
+              <div class="text-center w-[140px] flex flex-col items-center">
+                <img src="./images/img-7.png" alt="" />
+                <i class="flex gap-1">
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                </i>
+                <h1 class="text-lg font-semibold">Sofa</h1>
+                <p class="text-gray-600">185.00 TK</p>
+              </div>
+            </div>
 
-          <div class="text-center w-[140px] flex flex-col items-center ">
-            <img src="./images/img-7.png" alt="">
-            <i class="flex gap-1">
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-            </i>
-            <h1 class="text-lg font-semibold">K. Accessories</h1>
-            <p class="text-gray-600">185.00 TK</p>
+            <!-- 8th card -->
+            <div onclick="getProductData(this)" data-name="Chair" data-price="299.00">
+              <div class="text-center w-[140px] flex flex-col items-center">
+                <img src="./images/img-8.png" alt="" />
+                <i class="flex gap-1">
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                </i>
+                <h1 class="text-lg font-semibold">Chair</h1>
+                <p class="text-gray-600">299.00 TK</p>
+              </div>
+            </div>
+
+            <!-- 9th card -->
+            <div onclick="getProductData(this)" data-name="Premium Sofa" data-price="339.00">
+              <div class="text-center w-[140px] flex flex-col items-center">
+                <img src="./images/img-9.png" alt="" />
+                <i class="flex gap-1">
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                  <i class="text-yellow-400 fa-solid fa-star"></i>
+                </i>
+                <h1 class="text-lg font-semibold">Premium Sofa</h1>
+                <p class="text-gray-600">339.00 TK</p>
+              </div>
+            </div>
           </div>
-
-          </div>
-
-          <div>  
-
-          <div class="text-center w-[140px] flex flex-col items-center ">
-            <img src="./images/img-8.png" alt="">
-            <i class="flex gap-1">
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-            </i>
-            <h1 class="text-lg font-semibold">K. Accessories</h1>
-            <p class="text-gray-600">299.00 TK</p>
-          </div>
-
-          </div>
-
-          <div>  
-
-          <div class="text-center w-[140px] flex flex-col items-center ">
-            <img src="./images/img-9.png" alt="">
-            <i class="flex gap-1">
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-              <i class="text-yellow-400 fa-solid fa-star"></i>
-            </i>
-            <h1 class="text-lg font-semibold">Home Cooker</h1>
-            <p class="text-gray-600">339.00 TK</p>
-          </div>
-
-          </div>
-
-
-</div>
-
-
         </section>
+      </div>
 
-
-          </div>
-
-
-
-
-
-
-      
-
-      <div class="lg:w-[30%]  flex justify-center mt-6 ">
-
+      <div class="lg:w-[30%] flex justify-center mt-6">
         <form class="flex flex-col gap-2 px-10 py-6">
-
           <h1 class="text-lg font-serif">Have coupon?</h1>
 
-          <div class="flex items-center ">
-            <input class="border p-2  rounded-md outline-none border-r-0 rounded-r-none placeholder:text-gray-600" type="text" placeholder="Coupon code">
-         <button class="bg-[#E527B2] cursor-pointer text-white p-2  px-4 rounded-md rounded-l-none border-l-0">Apply</button>
+          <div class="flex items-center">
+            <input
+              class="border p-2 rounded-md outline-none border-r-0 rounded-r-none placeholder:text-gray-600"
+              type="text"
+              placeholder="Coupon code"
+            />
+            <button
+              class="bg-[#E527B2] cursor-pointer text-white p-2 px-4 rounded-md rounded-l-none border-l-0"
+            >
+              Apply
+            </button>
           </div>
 
           <div class="mt-6 text-xl font-semibold">
@@ -269,19 +260,18 @@
 
           <ol class="mt-6 text-xl font-semibold">
             <li>Total price: <span class="text-gray-500"> 257.00TK</span></li>
-            <li>Discount :  <span class="text-gray-500"> 51.00TK</span></li>
+            <li>Discount : <span class="text-gray-500"> 51.00TK</span></li>
             <li>Total: <span class="text-gray-500"> 205.00TK</span></li>
           </ol>
 
-          <button class="bg-[#E527B2] text-white py-2 rounded-sm mt-4 cursor-pointer">Make Purchase</button>
-
+          <button
+            class="bg-[#E527B2] text-white py-2 rounded-sm mt-4 cursor-pointer"
+          >
+            Make Purchase
+          </button>
         </form>
-
       </div>
-
-
-     </section> 
-
-
-</body>
+    </section>
+  </body>
+  <script src="./index.js"></script>
 </html>
